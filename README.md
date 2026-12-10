@@ -83,6 +83,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0427-construct-quad-tree](https://github.com/xuekevin/leetcode-solutions/tree/main/0427-construct-quad-tree/) | Medium |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/xuekevin/leetcode-solutions/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
 | [0502-ipo](https://github.com/xuekevin/leetcode-solutions/tree/main/0502-ipo/) | Hard |
+| [0540-single-element-in-a-sorted-array](https://github.com/xuekevin/leetcode-solutions/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/xuekevin/leetcode-solutions/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [0875-koko-eating-bananas](https://github.com/xuekevin/leetcode-solutions/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0909-snakes-and-ladders](https://github.com/xuekevin/leetcode-solutions/tree/main/0909-snakes-and-ladders/) | Medium |
@@ -250,6 +251,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0222-count-complete-tree-nodes](https://github.com/xuekevin/leetcode-solutions/tree/main/0222-count-complete-tree-nodes/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/xuekevin/leetcode-solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/xuekevin/leetcode-solutions/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
+| [0540-single-element-in-a-sorted-array](https://github.com/xuekevin/leetcode-solutions/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/xuekevin/leetcode-solutions/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [0875-koko-eating-bananas](https://github.com/xuekevin/leetcode-solutions/tree/main/0875-koko-eating-bananas/) | Medium |
 ## Greedy
