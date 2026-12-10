@@ -88,6 +88,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0875-koko-eating-bananas](https://github.com/xuekevin/leetcode-solutions/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0909-snakes-and-ladders](https://github.com/xuekevin/leetcode-solutions/tree/main/0909-snakes-and-ladders/) | Medium |
 | [0918-maximum-sum-circular-subarray](https://github.com/xuekevin/leetcode-solutions/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
+| [2226-maximum-candies-allocated-to-k-children](https://github.com/xuekevin/leetcode-solutions/tree/main/2226-maximum-candies-allocated-to-k-children/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -254,6 +255,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0540-single-element-in-a-sorted-array](https://github.com/xuekevin/leetcode-solutions/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/xuekevin/leetcode-solutions/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [0875-koko-eating-bananas](https://github.com/xuekevin/leetcode-solutions/tree/main/0875-koko-eating-bananas/) | Medium |
+| [2226-maximum-candies-allocated-to-k-children](https://github.com/xuekevin/leetcode-solutions/tree/main/2226-maximum-candies-allocated-to-k-children/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
