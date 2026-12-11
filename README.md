@@ -354,6 +354,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0543-diameter-of-binary-tree](https://github.com/xuekevin/leetcode-solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0563-binary-tree-tilt](https://github.com/xuekevin/leetcode-solutions/tree/main/0563-binary-tree-tilt/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/xuekevin/leetcode-solutions/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
+| [0662-maximum-width-of-binary-tree](https://github.com/xuekevin/leetcode-solutions/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0687-longest-univalue-path](https://github.com/xuekevin/leetcode-solutions/tree/main/0687-longest-univalue-path/) | Medium |
 | [0979-distribute-coins-in-binary-tree](https://github.com/xuekevin/leetcode-solutions/tree/main/0979-distribute-coins-in-binary-tree/) | Medium |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/xuekevin/leetcode-solutions/tree/main/1373-maximum-sum-bst-in-binary-tree/) | Hard |
@@ -386,6 +387,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0543-diameter-of-binary-tree](https://github.com/xuekevin/leetcode-solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0563-binary-tree-tilt](https://github.com/xuekevin/leetcode-solutions/tree/main/0563-binary-tree-tilt/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/xuekevin/leetcode-solutions/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
+| [0662-maximum-width-of-binary-tree](https://github.com/xuekevin/leetcode-solutions/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0687-longest-univalue-path](https://github.com/xuekevin/leetcode-solutions/tree/main/0687-longest-univalue-path/) | Medium |
 | [0979-distribute-coins-in-binary-tree](https://github.com/xuekevin/leetcode-solutions/tree/main/0979-distribute-coins-in-binary-tree/) | Medium |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/xuekevin/leetcode-solutions/tree/main/1373-maximum-sum-bst-in-binary-tree/) | Hard |
@@ -412,6 +414,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0433-minimum-genetic-mutation](https://github.com/xuekevin/leetcode-solutions/tree/main/0433-minimum-genetic-mutation/) | Medium |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/xuekevin/leetcode-solutions/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/xuekevin/leetcode-solutions/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
+| [0662-maximum-width-of-binary-tree](https://github.com/xuekevin/leetcode-solutions/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0909-snakes-and-ladders](https://github.com/xuekevin/leetcode-solutions/tree/main/0909-snakes-and-ladders/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -441,6 +444,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0543-diameter-of-binary-tree](https://github.com/xuekevin/leetcode-solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0563-binary-tree-tilt](https://github.com/xuekevin/leetcode-solutions/tree/main/0563-binary-tree-tilt/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/xuekevin/leetcode-solutions/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
+| [0662-maximum-width-of-binary-tree](https://github.com/xuekevin/leetcode-solutions/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0687-longest-univalue-path](https://github.com/xuekevin/leetcode-solutions/tree/main/0687-longest-univalue-path/) | Medium |
 | [0979-distribute-coins-in-binary-tree](https://github.com/xuekevin/leetcode-solutions/tree/main/0979-distribute-coins-in-binary-tree/) | Medium |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/xuekevin/leetcode-solutions/tree/main/1373-maximum-sum-bst-in-binary-tree/) | Hard |
