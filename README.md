@@ -695,15 +695,18 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0207-course-schedule](https://github.com/xuekevin/leetcode-solutions/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/xuekevin/leetcode-solutions/tree/main/0210-course-schedule-ii/) | Medium |
 | [0399-evaluate-division](https://github.com/xuekevin/leetcode-solutions/tree/main/0399-evaluate-division/) | Medium |
+| [1136-parallel-courses](https://github.com/xuekevin/leetcode-solutions/tree/main/1136-parallel-courses/) | Medium |
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/xuekevin/leetcode-solutions/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/xuekevin/leetcode-solutions/tree/main/0210-course-schedule-ii/) | Medium |
+| [1136-parallel-courses](https://github.com/xuekevin/leetcode-solutions/tree/main/1136-parallel-courses/) | Medium |
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/xuekevin/leetcode-solutions/tree/main/0207-course-schedule/) | Medium |
+| [1136-parallel-courses](https://github.com/xuekevin/leetcode-solutions/tree/main/1136-parallel-courses/) | Medium |
 ## Shortest Path
 | Problem Name | Difficulty |
 | ------- | ------- |
