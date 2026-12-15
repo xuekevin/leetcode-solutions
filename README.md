@@ -89,6 +89,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0875-koko-eating-bananas](https://github.com/xuekevin/leetcode-solutions/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0909-snakes-and-ladders](https://github.com/xuekevin/leetcode-solutions/tree/main/0909-snakes-and-ladders/) | Medium |
 | [0918-maximum-sum-circular-subarray](https://github.com/xuekevin/leetcode-solutions/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
+| [1219-path-with-maximum-gold](https://github.com/xuekevin/leetcode-solutions/tree/main/1219-path-with-maximum-gold/) | Medium |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/xuekevin/leetcode-solutions/tree/main/2226-maximum-candies-allocated-to-k-children/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -564,6 +565,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0254-factor-combinations](https://github.com/xuekevin/leetcode-solutions/tree/main/0254-factor-combinations/) | Medium |
 | [0267-palindrome-permutation-ii](https://github.com/xuekevin/leetcode-solutions/tree/main/0267-palindrome-permutation-ii/) | Medium |
 | [0320-generalized-abbreviation](https://github.com/xuekevin/leetcode-solutions/tree/main/0320-generalized-abbreviation/) | Medium |
+| [1219-path-with-maximum-gold](https://github.com/xuekevin/leetcode-solutions/tree/main/1219-path-with-maximum-gold/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -589,6 +591,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0289-game-of-life](https://github.com/xuekevin/leetcode-solutions/tree/main/0289-game-of-life/) | Medium |
 | [0427-construct-quad-tree](https://github.com/xuekevin/leetcode-solutions/tree/main/0427-construct-quad-tree/) | Medium |
 | [0909-snakes-and-ladders](https://github.com/xuekevin/leetcode-solutions/tree/main/0909-snakes-and-ladders/) | Medium |
+| [1219-path-with-maximum-gold](https://github.com/xuekevin/leetcode-solutions/tree/main/1219-path-with-maximum-gold/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
