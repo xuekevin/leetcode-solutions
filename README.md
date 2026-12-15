@@ -365,6 +365,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0662-maximum-width-of-binary-tree](https://github.com/xuekevin/leetcode-solutions/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0687-longest-univalue-path](https://github.com/xuekevin/leetcode-solutions/tree/main/0687-longest-univalue-path/) | Medium |
 | [0979-distribute-coins-in-binary-tree](https://github.com/xuekevin/leetcode-solutions/tree/main/0979-distribute-coins-in-binary-tree/) | Medium |
+| [1120-maximum-average-subtree](https://github.com/xuekevin/leetcode-solutions/tree/main/1120-maximum-average-subtree/) | Medium |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/xuekevin/leetcode-solutions/tree/main/1373-maximum-sum-bst-in-binary-tree/) | Hard |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/xuekevin/leetcode-solutions/tree/main/1644-lowest-common-ancestor-of-a-binary-tree-ii/) | Medium |
 ## Depth-First Search
@@ -402,6 +403,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0662-maximum-width-of-binary-tree](https://github.com/xuekevin/leetcode-solutions/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0687-longest-univalue-path](https://github.com/xuekevin/leetcode-solutions/tree/main/0687-longest-univalue-path/) | Medium |
 | [0979-distribute-coins-in-binary-tree](https://github.com/xuekevin/leetcode-solutions/tree/main/0979-distribute-coins-in-binary-tree/) | Medium |
+| [1120-maximum-average-subtree](https://github.com/xuekevin/leetcode-solutions/tree/main/1120-maximum-average-subtree/) | Medium |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/xuekevin/leetcode-solutions/tree/main/1373-maximum-sum-bst-in-binary-tree/) | Hard |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/xuekevin/leetcode-solutions/tree/main/1644-lowest-common-ancestor-of-a-binary-tree-ii/) | Medium |
 ## Breadth-First Search
@@ -464,6 +466,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0662-maximum-width-of-binary-tree](https://github.com/xuekevin/leetcode-solutions/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0687-longest-univalue-path](https://github.com/xuekevin/leetcode-solutions/tree/main/0687-longest-univalue-path/) | Medium |
 | [0979-distribute-coins-in-binary-tree](https://github.com/xuekevin/leetcode-solutions/tree/main/0979-distribute-coins-in-binary-tree/) | Medium |
+| [1120-maximum-average-subtree](https://github.com/xuekevin/leetcode-solutions/tree/main/1120-maximum-average-subtree/) | Medium |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/xuekevin/leetcode-solutions/tree/main/1373-maximum-sum-bst-in-binary-tree/) | Hard |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/xuekevin/leetcode-solutions/tree/main/1644-lowest-common-ancestor-of-a-binary-tree-ii/) | Medium |
 ## Bit Manipulation
