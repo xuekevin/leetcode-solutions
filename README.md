@@ -160,6 +160,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0242-valid-anagram](https://github.com/xuekevin/leetcode-solutions/tree/main/0242-valid-anagram/) | Easy |
 | [0267-palindrome-permutation-ii](https://github.com/xuekevin/leetcode-solutions/tree/main/0267-palindrome-permutation-ii/) | Medium |
 | [0290-word-pattern](https://github.com/xuekevin/leetcode-solutions/tree/main/0290-word-pattern/) | Easy |
+| [0320-generalized-abbreviation](https://github.com/xuekevin/leetcode-solutions/tree/main/0320-generalized-abbreviation/) | Medium |
 | [0383-ransom-note](https://github.com/xuekevin/leetcode-solutions/tree/main/0383-ransom-note/) | Easy |
 | [0392-is-subsequence](https://github.com/xuekevin/leetcode-solutions/tree/main/0392-is-subsequence/) | Easy |
 | [0399-evaluate-division](https://github.com/xuekevin/leetcode-solutions/tree/main/0399-evaluate-division/) | Medium |
@@ -465,6 +466,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0191-number-of-1-bits](https://github.com/xuekevin/leetcode-solutions/tree/main/0191-number-of-1-bits/) | Easy |
 | [0201-bitwise-and-of-numbers-range](https://github.com/xuekevin/leetcode-solutions/tree/main/0201-bitwise-and-of-numbers-range/) | Medium |
 | [0222-count-complete-tree-nodes](https://github.com/xuekevin/leetcode-solutions/tree/main/0222-count-complete-tree-nodes/) | Medium |
+| [0320-generalized-abbreviation](https://github.com/xuekevin/leetcode-solutions/tree/main/0320-generalized-abbreviation/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -561,6 +563,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0212-word-search-ii](https://github.com/xuekevin/leetcode-solutions/tree/main/0212-word-search-ii/) | Hard |
 | [0254-factor-combinations](https://github.com/xuekevin/leetcode-solutions/tree/main/0254-factor-combinations/) | Medium |
 | [0267-palindrome-permutation-ii](https://github.com/xuekevin/leetcode-solutions/tree/main/0267-palindrome-permutation-ii/) | Medium |
+| [0320-generalized-abbreviation](https://github.com/xuekevin/leetcode-solutions/tree/main/0320-generalized-abbreviation/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
