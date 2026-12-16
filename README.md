@@ -89,6 +89,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0875-koko-eating-bananas](https://github.com/xuekevin/leetcode-solutions/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0909-snakes-and-ladders](https://github.com/xuekevin/leetcode-solutions/tree/main/0909-snakes-and-ladders/) | Medium |
 | [0918-maximum-sum-circular-subarray](https://github.com/xuekevin/leetcode-solutions/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/xuekevin/leetcode-solutions/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1219-path-with-maximum-gold](https://github.com/xuekevin/leetcode-solutions/tree/main/1219-path-with-maximum-gold/) | Medium |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/xuekevin/leetcode-solutions/tree/main/2226-maximum-candies-allocated-to-k-children/) | Medium |
 ## Hash Table
@@ -331,6 +332,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0155-min-stack](https://github.com/xuekevin/leetcode-solutions/tree/main/0155-min-stack/) | Medium |
 | [0173-binary-search-tree-iterator](https://github.com/xuekevin/leetcode-solutions/tree/main/0173-binary-search-tree-iterator/) | Medium |
 | [0224-basic-calculator](https://github.com/xuekevin/leetcode-solutions/tree/main/0224-basic-calculator/) | Hard |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/xuekevin/leetcode-solutions/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -366,6 +368,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0662-maximum-width-of-binary-tree](https://github.com/xuekevin/leetcode-solutions/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0687-longest-univalue-path](https://github.com/xuekevin/leetcode-solutions/tree/main/0687-longest-univalue-path/) | Medium |
 | [0979-distribute-coins-in-binary-tree](https://github.com/xuekevin/leetcode-solutions/tree/main/0979-distribute-coins-in-binary-tree/) | Medium |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/xuekevin/leetcode-solutions/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1120-maximum-average-subtree](https://github.com/xuekevin/leetcode-solutions/tree/main/1120-maximum-average-subtree/) | Medium |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/xuekevin/leetcode-solutions/tree/main/1373-maximum-sum-bst-in-binary-tree/) | Hard |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/xuekevin/leetcode-solutions/tree/main/1644-lowest-common-ancestor-of-a-binary-tree-ii/) | Medium |
@@ -469,6 +472,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0662-maximum-width-of-binary-tree](https://github.com/xuekevin/leetcode-solutions/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0687-longest-univalue-path](https://github.com/xuekevin/leetcode-solutions/tree/main/0687-longest-univalue-path/) | Medium |
 | [0979-distribute-coins-in-binary-tree](https://github.com/xuekevin/leetcode-solutions/tree/main/0979-distribute-coins-in-binary-tree/) | Medium |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/xuekevin/leetcode-solutions/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1120-maximum-average-subtree](https://github.com/xuekevin/leetcode-solutions/tree/main/1120-maximum-average-subtree/) | Medium |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/xuekevin/leetcode-solutions/tree/main/1373-maximum-sum-bst-in-binary-tree/) | Hard |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/xuekevin/leetcode-solutions/tree/main/1644-lowest-common-ancestor-of-a-binary-tree-ii/) | Medium |
@@ -537,6 +541,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0230-kth-smallest-element-in-a-bst](https://github.com/xuekevin/leetcode-solutions/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0285-inorder-successor-in-bst](https://github.com/xuekevin/leetcode-solutions/tree/main/0285-inorder-successor-in-bst/) | Medium |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/xuekevin/leetcode-solutions/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/xuekevin/leetcode-solutions/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/xuekevin/leetcode-solutions/tree/main/1373-maximum-sum-bst-in-binary-tree/) | Hard |
 ## Iterator
 | Problem Name | Difficulty |
@@ -764,6 +769,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/xuekevin/leetcode-solutions/tree/main/0042-trapping-rain-water/) | Hard |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/xuekevin/leetcode-solutions/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 ## Algorithm X
 | Problem Name | Difficulty |
 | ------- | ------- |
